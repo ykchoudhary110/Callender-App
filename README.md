@@ -104,7 +104,6 @@ Recommended version: 18+
 
 🚀 Future Improvements
 Add event system (like Google Calendar)
-Dark mode support
 
 👨‍💻 Author
 
