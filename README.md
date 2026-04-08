@@ -45,10 +45,9 @@ npx tailwindcss init -p
 
 6️⃣ Configure Tailwind
 👉 Open tailwind.config.js and replace with:
-/** @type {import('tailwindcss').Config} */
-export default {
+module.exports = {
+  darkMode: 'class',
   content: [
-    "./index.html",
     "./src/**/*.{js,jsx,ts,tsx}",
   ],
   theme: {
@@ -56,7 +55,8 @@ export default {
   },
   plugins: [],
 }
-<img width="685" height="332" alt="image" src="https://github.com/user-attachments/assets/a2ed9456-8601-41a8-96eb-7ee9bbde9ddd" />
+<img width="669" height="430" alt="image" src="https://github.com/user-attachments/assets/82273d6c-a02d-463b-8c4f-bb5d6e15a06a" />
+
 
 👉 Open src/index.css and add:
 @tailwind base;
